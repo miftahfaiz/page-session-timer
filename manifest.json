@@ -1,0 +1,16 @@
+{
+    "manifest_version": 3,
+    "name": "Page Session Timer",
+    "version": "1",
+    "description": "Timer for each session",
+    "permissions": ["storage"],
+    "action": {
+        "default_popup": "./popup/popup.html"
+    },
+    "content_scripts": [
+        {
+            "matches": ["<all_urls>"],
+            "js": ["./scripts/content.js"]
+        }
+    ]
+}
